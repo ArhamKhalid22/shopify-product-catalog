@@ -1,0 +1,171 @@
+Title,URL handle,Vendor,Type,Published on online store,Status,SKU,Option1 name,Option1 value,Option2 name,Option2 value,Price,Inventory tracker,Inventory quantity,Continue selling when out of stock,Requires shipping,Fulfillment service
+Ridge Trail Tee,fl-001,Fieldline Supply,T-Shirts,false,draft,FL-001-S-BK,Size,S,Color,Black,22.50,shopify,0,deny,true,manual
+,fl-001,,,,,FL-001-S-MS,,S,,Moss,22.50,shopify,18,deny,true,manual
+,fl-001,,,,,FL-001-M-BK,,M,,Black,22.50,shopify,7,deny,true,manual
+,fl-001,,,,,FL-001-M-MS,,M,,Moss,22.50,shopify,5,deny,true,manual
+,fl-001,,,,,FL-001-L-BK,,L,,Black,22.50,shopify,12,deny,true,manual
+,fl-001,,,,,FL-001-L-MS,,L,,Moss,22.50,shopify,25,deny,true,manual
+Creekside Tee,fl-002,Fieldline Supply,T-Shirts,false,draft,FL-002-S-NV,Size,S,Color,Navy,24.50,shopify,33,deny,true,manual
+,fl-002,,,,,FL-002-S-SD,,S,,Sand,24.50,shopify,29,deny,true,manual
+,fl-002,,,,,FL-002-M-NV,,M,,Navy,24.50,shopify,38,deny,true,manual
+,fl-002,,,,,FL-002-M-SD,,M,,Sand,24.50,shopify,11,deny,true,manual
+,fl-002,,,,,FL-002-L-NV,,L,,Navy,24.50,shopify,42,deny,true,manual
+,fl-002,,,,,FL-002-L-SD,,L,,Sand,24.50,shopify,0,deny,true,manual
+Switchback Tee,fl-003,Fieldline Supply,T-Shirts,false,draft,FL-003-S-SL,Size,S,Color,Slate,26.50,shopify,5,deny,true,manual
+,fl-003,,,,,FL-003-S-FG,,S,,Forest Green,26.50,shopify,12,deny,true,manual
+,fl-003,,,,,FL-003-M-SL,,M,,Slate,26.50,shopify,25,deny,true,manual
+,fl-003,,,,,FL-003-M-FG,,M,,Forest Green,26.50,shopify,21,deny,true,manual
+,fl-003,,,,,FL-003-L-SL,,L,,Slate,26.50,shopify,16,deny,true,manual
+,fl-003,,,,,FL-003-L-FG,,L,,Forest Green,26.50,shopify,33,deny,true,manual
+Daybreak Tee,fl-004,Fieldline Supply,T-Shirts,false,draft,FL-004-S-BK,Size,S,Color,Black,28.50,shopify,11,deny,true,manual
+,fl-004,,,,,FL-004-S-MS,,S,,Moss,28.50,shopify,42,deny,true,manual
+,fl-004,,,,,FL-004-M-BK,,M,,Black,28.50,shopify,0,deny,true,manual
+,fl-004,,,,,FL-004-M-MS,,M,,Moss,28.50,shopify,18,deny,true,manual
+,fl-004,,,,,FL-004-L-BK,,L,,Black,28.50,shopify,7,deny,true,manual
+,fl-004,,,,,FL-004-L-MS,,L,,Moss,28.50,shopify,5,deny,true,manual
+Dune Tee,fl-005,Fieldline Supply,T-Shirts,false,draft,FL-005-S-NV,Size,S,Color,Navy,30.50,shopify,21,deny,true,manual
+,fl-005,,,,,FL-005-S-SD,,S,,Sand,30.50,shopify,16,deny,true,manual
+,fl-005,,,,,FL-005-M-NV,,M,,Navy,30.50,shopify,33,deny,true,manual
+,fl-005,,,,,FL-005-M-SD,,M,,Sand,30.50,shopify,29,deny,true,manual
+,fl-005,,,,,FL-005-L-NV,,L,,Navy,30.50,shopify,38,deny,true,manual
+,fl-005,,,,,FL-005-L-SD,,L,,Sand,30.50,shopify,11,deny,true,manual
+Fern Hollow Tee,fl-006,Fieldline Supply,T-Shirts,false,draft,FL-006-S-SL,Size,S,Color,Slate,22.50,shopify,18,deny,true,manual
+,fl-006,,,,,FL-006-S-FG,,S,,Forest Green,22.50,shopify,7,deny,true,manual
+,fl-006,,,,,FL-006-M-SL,,M,,Slate,22.50,shopify,5,deny,true,manual
+,fl-006,,,,,FL-006-M-FG,,M,,Forest Green,22.50,shopify,12,deny,true,manual
+,fl-006,,,,,FL-006-L-SL,,L,,Slate,22.50,shopify,25,deny,true,manual
+,fl-006,,,,,FL-006-L-FG,,L,,Forest Green,22.50,shopify,21,deny,true,manual
+Pinecrest Tee,fl-007,Fieldline Supply,T-Shirts,false,draft,FL-007-S-BK,Size,S,Color,Black,24.50,shopify,29,deny,true,manual
+,fl-007,,,,,FL-007-S-MS,,S,,Moss,24.50,shopify,38,deny,true,manual
+,fl-007,,,,,FL-007-M-BK,,M,,Black,24.50,shopify,11,deny,true,manual
+,fl-007,,,,,FL-007-M-MS,,M,,Moss,24.50,shopify,42,deny,true,manual
+,fl-007,,,,,FL-007-L-BK,,L,,Black,24.50,shopify,0,deny,true,manual
+,fl-007,,,,,FL-007-L-MS,,L,,Moss,24.50,shopify,18,deny,true,manual
+Sundown Tee,fl-008,Fieldline Supply,T-Shirts,false,draft,FL-008-S-NV,Size,S,Color,Navy,26.50,shopify,12,deny,true,manual
+,fl-008,,,,,FL-008-S-SD,,S,,Sand,26.50,shopify,25,deny,true,manual
+,fl-008,,,,,FL-008-M-NV,,M,,Navy,26.50,shopify,21,deny,true,manual
+,fl-008,,,,,FL-008-M-SD,,M,,Sand,26.50,shopify,16,deny,true,manual
+,fl-008,,,,,FL-008-L-NV,,L,,Navy,26.50,shopify,33,deny,true,manual
+,fl-008,,,,,FL-008-L-SD,,L,,Sand,26.50,shopify,29,deny,true,manual
+High Meadow Tee,fl-009,Fieldline Supply,T-Shirts,false,draft,FL-009-S-SL,Size,S,Color,Slate,28.50,shopify,42,deny,true,manual
+,fl-009,,,,,FL-009-S-FG,,S,,Forest Green,28.50,shopify,0,deny,true,manual
+,fl-009,,,,,FL-009-M-SL,,M,,Slate,28.50,shopify,18,deny,true,manual
+,fl-009,,,,,FL-009-M-FG,,M,,Forest Green,28.50,shopify,7,deny,true,manual
+,fl-009,,,,,FL-009-L-SL,,L,,Slate,28.50,shopify,5,deny,true,manual
+,fl-009,,,,,FL-009-L-FG,,L,,Forest Green,28.50,shopify,12,deny,true,manual
+Birch Run Tee,fl-010,Fieldline Supply,T-Shirts,false,draft,FL-010-S-BK,Size,S,Color,Black,30.50,shopify,16,deny,true,manual
+,fl-010,,,,,FL-010-S-MS,,S,,Moss,30.50,shopify,33,deny,true,manual
+,fl-010,,,,,FL-010-M-BK,,M,,Black,30.50,shopify,29,deny,true,manual
+,fl-010,,,,,FL-010-M-MS,,M,,Moss,30.50,shopify,38,deny,true,manual
+,fl-010,,,,,FL-010-L-BK,,L,,Black,30.50,shopify,11,deny,true,manual
+,fl-010,,,,,FL-010-L-MS,,L,,Moss,30.50,shopify,42,deny,true,manual
+Campfire Sweatshirt,fl-011,Fieldline Supply,Sweatshirts,false,draft,FL-011-M-BK,Size,M,Color,Black,46.50,shopify,33,deny,true,manual
+,fl-011,,,,,FL-011-M-MS,,M,,Moss,46.50,shopify,29,deny,true,manual
+,fl-011,,,,,FL-011-L-BK,,L,,Black,46.50,shopify,38,deny,true,manual
+,fl-011,,,,,FL-011-L-MS,,L,,Moss,46.50,shopify,11,deny,true,manual
+Riverbank Sweatshirt,fl-012,Fieldline Supply,Sweatshirts,false,draft,FL-012-M-NV,Size,M,Color,Navy,48.50,shopify,18,deny,true,manual
+,fl-012,,,,,FL-012-M-SD,,M,,Sand,48.50,shopify,7,deny,true,manual
+,fl-012,,,,,FL-012-L-NV,,L,,Navy,48.50,shopify,5,deny,true,manual
+,fl-012,,,,,FL-012-L-SD,,L,,Sand,48.50,shopify,12,deny,true,manual
+Timberline Sweatshirt,fl-013,Fieldline Supply,Sweatshirts,false,draft,FL-013-M-SL,Size,M,Color,Slate,50.50,shopify,16,deny,true,manual
+,fl-013,,,,,FL-013-M-FG,,M,,Forest Green,50.50,shopify,33,deny,true,manual
+,fl-013,,,,,FL-013-L-SL,,L,,Slate,50.50,shopify,29,deny,true,manual
+,fl-013,,,,,FL-013-L-FG,,L,,Forest Green,50.50,shopify,38,deny,true,manual
+West Ridge Sweatshirt,fl-014,Fieldline Supply,Sweatshirts,false,draft,FL-014-M-BK,Size,M,Color,Black,52.50,shopify,0,deny,true,manual
+,fl-014,,,,,FL-014-M-MS,,M,,Moss,52.50,shopify,18,deny,true,manual
+,fl-014,,,,,FL-014-L-BK,,L,,Black,52.50,shopify,7,deny,true,manual
+,fl-014,,,,,FL-014-L-MS,,L,,Moss,52.50,shopify,5,deny,true,manual
+Fogline Sweatshirt,fl-015,Fieldline Supply,Sweatshirts,false,draft,FL-015-M-NV,Size,M,Color,Navy,54.50,shopify,21,deny,true,manual
+,fl-015,,,,,FL-015-M-SD,,M,,Sand,54.50,shopify,16,deny,true,manual
+,fl-015,,,,,FL-015-L-NV,,L,,Navy,54.50,shopify,33,deny,true,manual
+,fl-015,,,,,FL-015-L-SD,,L,,Sand,54.50,shopify,29,deny,true,manual
+North Loop Sweatshirt,fl-016,Fieldline Supply,Sweatshirts,false,draft,FL-016-M-SL,Size,M,Color,Slate,46.50,shopify,42,deny,true,manual
+,fl-016,,,,,FL-016-M-FG,,M,,Forest Green,46.50,shopify,0,deny,true,manual
+,fl-016,,,,,FL-016-L-SL,,L,,Slate,46.50,shopify,18,deny,true,manual
+,fl-016,,,,,FL-016-L-FG,,L,,Forest Green,46.50,shopify,7,deny,true,manual
+Granite Sweatshirt,fl-017,Fieldline Supply,Sweatshirts,false,draft,FL-017-M-BK,Size,M,Color,Black,48.50,shopify,25,deny,true,manual
+,fl-017,,,,,FL-017-M-MS,,M,,Moss,48.50,shopify,21,deny,true,manual
+,fl-017,,,,,FL-017-L-BK,,L,,Black,48.50,shopify,16,deny,true,manual
+,fl-017,,,,,FL-017-L-MS,,L,,Moss,48.50,shopify,33,deny,true,manual
+Cedar Grove Sweatshirt,fl-018,Fieldline Supply,Sweatshirts,false,draft,FL-018-M-NV,Size,M,Color,Navy,50.50,shopify,11,deny,true,manual
+,fl-018,,,,,FL-018-M-SD,,M,,Sand,50.50,shopify,42,deny,true,manual
+,fl-018,,,,,FL-018-L-NV,,L,,Navy,50.50,shopify,0,deny,true,manual
+,fl-018,,,,,FL-018-L-SD,,L,,Sand,50.50,shopify,18,deny,true,manual
+Blue Hour Sweatshirt,fl-019,Fieldline Supply,Sweatshirts,false,draft,FL-019-M-SL,Size,M,Color,Slate,52.50,shopify,12,deny,true,manual
+,fl-019,,,,,FL-019-M-FG,,M,,Forest Green,52.50,shopify,25,deny,true,manual
+,fl-019,,,,,FL-019-L-SL,,L,,Slate,52.50,shopify,21,deny,true,manual
+,fl-019,,,,,FL-019-L-FG,,L,,Forest Green,52.50,shopify,16,deny,true,manual
+Riverside Sweatshirt,fl-020,Fieldline Supply,Sweatshirts,false,draft,FL-020-M-BK,Size,M,Color,Black,54.50,shopify,38,deny,true,manual
+,fl-020,,,,,FL-020-M-MS,,M,,Moss,54.50,shopify,11,deny,true,manual
+,fl-020,,,,,FL-020-L-BK,,L,,Black,54.50,shopify,42,deny,true,manual
+,fl-020,,,,,FL-020-L-MS,,L,,Moss,54.50,shopify,0,deny,true,manual
+Summit Cap,fl-021,Fieldline Supply,Caps,false,draft,FL-021-BK,Color,Black,,,19.50,shopify,29,deny,true,manual
+,fl-021,,,,,FL-021-MS,,Moss,,,19.50,shopify,38,deny,true,manual
+,fl-021,,,,,FL-021-GY,,Gray,,,19.50,shopify,11,deny,true,manual
+Trailhead Cap,fl-022,Fieldline Supply,Caps,false,draft,FL-022-NV,Color,Navy,,,21.50,shopify,18,deny,true,manual
+,fl-022,,,,,FL-022-SD,,Sand,,,21.50,shopify,7,deny,true,manual
+,fl-022,,,,,FL-022-RT,,Rust,,,21.50,shopify,5,deny,true,manual
+Outpost Cap,fl-023,Fieldline Supply,Caps,false,draft,FL-023-SL,Color,Slate,,,23.50,shopify,21,deny,true,manual
+,fl-023,,,,,FL-023-FG,,Forest Green,,,23.50,shopify,16,deny,true,manual
+,fl-023,,,,,FL-023-ST,,Stone,,,23.50,shopify,33,deny,true,manual
+Lookout Cap,fl-024,Fieldline Supply,Caps,false,draft,FL-024-BK,Color,Black,,,25.50,shopify,11,deny,true,manual
+,fl-024,,,,,FL-024-MS,,Moss,,,25.50,shopify,42,deny,true,manual
+,fl-024,,,,,FL-024-GY,,Gray,,,25.50,shopify,0,deny,true,manual
+Boardwalk Cap,fl-025,Fieldline Supply,Caps,false,draft,FL-025-NV,Color,Navy,,,27.50,shopify,5,deny,true,manual
+,fl-025,,,,,FL-025-SD,,Sand,,,27.50,shopify,12,deny,true,manual
+,fl-025,,,,,FL-025-RT,,Rust,,,27.50,shopify,25,deny,true,manual
+Canyon Cap,fl-026,Fieldline Supply,Caps,false,draft,FL-026-SL,Color,Slate,,,19.50,shopify,33,deny,true,manual
+,fl-026,,,,,FL-026-FG,,Forest Green,,,19.50,shopify,29,deny,true,manual
+,fl-026,,,,,FL-026-ST,,Stone,,,19.50,shopify,38,deny,true,manual
+Tideland Cap,fl-027,Fieldline Supply,Caps,false,draft,FL-027-BK,Color,Black,,,21.50,shopify,0,deny,true,manual
+,fl-027,,,,,FL-027-MS,,Moss,,,21.50,shopify,18,deny,true,manual
+,fl-027,,,,,FL-027-GY,,Gray,,,21.50,shopify,7,deny,true,manual
+Mesa Cap,fl-028,Fieldline Supply,Caps,false,draft,FL-028-NV,Color,Navy,,,23.50,shopify,25,deny,true,manual
+,fl-028,,,,,FL-028-SD,,Sand,,,23.50,shopify,21,deny,true,manual
+,fl-028,,,,,FL-028-RT,,Rust,,,23.50,shopify,16,deny,true,manual
+Waypoint Cap,fl-029,Fieldline Supply,Caps,false,draft,FL-029-SL,Color,Slate,,,25.50,shopify,38,deny,true,manual
+,fl-029,,,,,FL-029-FG,,Forest Green,,,25.50,shopify,11,deny,true,manual
+,fl-029,,,,,FL-029-ST,,Stone,,,25.50,shopify,42,deny,true,manual
+Juniper Cap,fl-030,Fieldline Supply,Caps,false,draft,FL-030-BK,Color,Black,,,27.50,shopify,7,deny,true,manual
+,fl-030,,,,,FL-030-MS,,Moss,,,27.50,shopify,5,deny,true,manual
+,fl-030,,,,,FL-030-GY,,Gray,,,27.50,shopify,12,deny,true,manual
+Market Tote Bag,fl-031,Fieldline Supply,Bags,false,draft,FL-031-BK,Color,Black,,,32.50,shopify,0,deny,true,manual
+,fl-031,,,,,FL-031-MS,,Moss,,,32.50,shopify,18,deny,true,manual
+Canal Crossbody Bag,fl-032,Fieldline Supply,Bags,false,draft,FL-032-NV,Color,Navy,,,34.50,shopify,12,deny,true,manual
+,fl-032,,,,,FL-032-SD,,Sand,,,34.50,shopify,25,deny,true,manual
+Transit Sling Bag,fl-033,Fieldline Supply,Bags,false,draft,FL-033-SL,Color,Slate,,,36.50,shopify,33,deny,true,manual
+,fl-033,,,,,FL-033-FG,,Forest Green,,,36.50,shopify,29,deny,true,manual
+Meadow Tote Bag,fl-034,Fieldline Supply,Bags,false,draft,FL-034-BK,Color,Black,,,38.50,shopify,42,deny,true,manual
+,fl-034,,,,,FL-034-MS,,Moss,,,38.50,shopify,0,deny,true,manual
+Ramble Day Bag,fl-035,Fieldline Supply,Bags,false,draft,FL-035-NV,Color,Navy,,,40.50,shopify,5,deny,true,manual
+,fl-035,,,,,FL-035-SD,,Sand,,,40.50,shopify,12,deny,true,manual
+Cove Rolltop Bag,fl-036,Fieldline Supply,Bags,false,draft,FL-036-SL,Color,Slate,,,32.50,shopify,16,deny,true,manual
+,fl-036,,,,,FL-036-FG,,Forest Green,,,32.50,shopify,33,deny,true,manual
+Harbor Utility Bag,fl-037,Fieldline Supply,Bags,false,draft,FL-037-BK,Color,Black,,,34.50,shopify,11,deny,true,manual
+,fl-037,,,,,FL-037-MS,,Moss,,,34.50,shopify,42,deny,true,manual
+Parkway Messenger Bag,fl-038,Fieldline Supply,Bags,false,draft,FL-038-NV,Color,Navy,,,36.50,shopify,7,deny,true,manual
+,fl-038,,,,,FL-038-SD,,Sand,,,36.50,shopify,5,deny,true,manual
+Basin Hip Bag,fl-039,Fieldline Supply,Bags,false,draft,FL-039-SL,Color,Slate,,,38.50,shopify,21,deny,true,manual
+,fl-039,,,,,FL-039-FG,,Forest Green,,,38.50,shopify,16,deny,true,manual
+Dockside Tote Bag,fl-040,Fieldline Supply,Bags,false,draft,FL-040-BK,Color,Black,,,40.50,shopify,38,deny,true,manual
+,fl-040,,,,,FL-040-MS,,Moss,,,40.50,shopify,11,deny,true,manual
+Rainier Bottle,fl-041,Fieldline Supply,Bottles,false,draft,FL-041-350,Capacity,350 mL,,,17.50,shopify,16,deny,true,manual
+,fl-041,,,,,FL-041-750,,750 mL,,,23.50,shopify,33,deny,true,manual
+Cairn Bottle,fl-042,Fieldline Supply,Bottles,false,draft,FL-042-350,Capacity,350 mL,,,19.50,shopify,11,deny,true,manual
+,fl-042,,,,,FL-042-750,,750 mL,,,25.50,shopify,42,deny,true,manual
+Evergreen Bottle,fl-043,Fieldline Supply,Bottles,false,draft,FL-043-350,Capacity,350 mL,,,21.50,shopify,7,deny,true,manual
+,fl-043,,,,,FL-043-750,,750 mL,,,27.50,shopify,5,deny,true,manual
+Alpine Bottle,fl-044,Fieldline Supply,Bottles,false,draft,FL-044-350,Capacity,350 mL,,,23.50,shopify,21,deny,true,manual
+,fl-044,,,,,FL-044-750,,750 mL,,,29.50,shopify,16,deny,true,manual
+Glacier Bottle,fl-045,Fieldline Supply,Bottles,false,draft,FL-045-350,Capacity,350 mL,,,25.50,shopify,38,deny,true,manual
+,fl-045,,,,,FL-045-750,,750 mL,,,31.50,shopify,11,deny,true,manual
+Estuary Bottle,fl-046,Fieldline Supply,Bottles,false,draft,FL-046-350,Capacity,350 mL,,,17.50,shopify,18,deny,true,manual
+,fl-046,,,,,FL-046-750,,750 mL,,,23.50,shopify,7,deny,true,manual
+Pebble Bottle,fl-047,Fieldline Supply,Bottles,false,draft,FL-047-350,Capacity,350 mL,,,19.50,shopify,25,deny,true,manual
+,fl-047,,,,,FL-047-750,,750 mL,,,25.50,shopify,21,deny,true,manual
+Cascade Bottle,fl-048,Fieldline Supply,Bottles,false,draft,FL-048-350,Capacity,350 mL,,,21.50,shopify,29,deny,true,manual
+,fl-048,,,,,FL-048-750,,750 mL,,,27.50,shopify,38,deny,true,manual
+Reservoir Bottle,fl-049,Fieldline Supply,Bottles,false,draft,FL-049-350,Capacity,350 mL,,,23.50,shopify,0,deny,true,manual
+,fl-049,,,,,FL-049-750,,750 mL,,,29.50,shopify,18,deny,true,manual
+Headwater Bottle,fl-050,Fieldline Supply,Bottles,false,draft,FL-050-350,Capacity,350 mL,,,25.50,shopify,12,deny,true,manual
+,fl-050,,,,,FL-050-750,,750 mL,,,31.50,shopify,25,deny,true,manual

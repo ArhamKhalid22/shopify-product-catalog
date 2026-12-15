@@ -1,0 +1,8 @@
+Source line,Product code,SKU,Action,Reason
+172,fl-001,FL-001-S-BK,Duplicate,Matches line 2
+173,fl-010,FL-010-L-MS,Duplicate,Matches line 61
+174,fl-023,FL-023-SL,Duplicate,Matches line 108
+175,fl-046,FL-046-350,Duplicate,Matches line 162
+176,FL-051,,Excluded,Missing Item SKU
+177,FL-052,FL-052-SD,Excluded,Invalid USD price
+178,FL-053,FL-053-350,Excluded,Stock must be a nonnegative whole number
